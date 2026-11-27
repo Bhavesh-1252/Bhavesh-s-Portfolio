@@ -5,7 +5,7 @@ const About = () => {
 
     const downloadResume = () => {
         const link = document.createElement("a");
-        link.href = "https://drive.google.com/file/d/12OSOF31qdGHz5mSHW7NDuVcPyF2Bk1CO/view?usp=drive_link";
+        link.href = "https://drive.google.com/file/d/17JsyjLzcGLn6DIEZ8slnfPcSVdSxLw06/view?usp=drive_link";
         link.target = "_blank";
         link.click();
     }
@@ -25,7 +25,7 @@ const About = () => {
                 </div>
 
                 <div className="flex flex-col justify-center gap-7">
-                    <p className='text-md md:text-lg text-[#374151] leading-relaxed'><span className='font-semibold'>Bhavesh Suthar</span>, a passionate <Link className="font-semibold" to={"https://www.w3schools.com/whatis/whatis_frontenddev.asp"}>frontend web developer</Link> dedicated to building intuitive, responsive, and visually engaging user interfaces. Specialized in crafting high-performance web applications using modern JavaScript frameworks like React, along with HTML, CSS, and UI best practices. </p>
+                    <p className='text-md md:text-lg text-[#374151] leading-relaxed'>{developerInfo.bio} </p>
 
                     <div className='text-[#4b5563] '>
                         <div className='flex items-center mb-5'>
